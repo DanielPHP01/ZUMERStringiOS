@@ -7,8 +7,13 @@
 
 import SwiftUI
 
+
+
 @main
 struct TestBALocalizationPhoneApp: App {
+    // Связываем AppDelegate с приложением
+    @UIApplicationDelegateAdaptor(AppDelegate.self) var appDelegate
+
     var body: some Scene {
         WindowGroup {
             ContentView()
